@@ -72,8 +72,6 @@ The dashboard displays:
 - Fraud Rate: 0.053%
 - Average Transaction Amount: 42.03
 
-*Note: Python analysis and Power BI dashboard figures are reported separately as displayed in their respective outputs.*
-
 ## Conclusion
 This project demonstrates how Python, SQL Server, and Power BI can be used together to analyze financial transaction data, explore fraudulent activity, identify patterns, and present meaningful insights through data visualization.
 
